@@ -1,5 +1,4 @@
-#Simplex8
-![](https://cloud.githubusercontent.com/assets/15948651/22409016/5867b65c-e640-11e6-860a-bd2a2d10de7c.png)
+
 #About The Project
 Simplex8 is a micro-controller that I designed and built using 14 breadboards and over 50 integrated circuit(IC) chips. This repository contains the Arduino program to load instructions onto the micro-controller, an assembler written in go to turn semi-readable instructions like "ADD 5" into machine code, and a simulator to test programs.
 
