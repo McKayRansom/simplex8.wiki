@@ -50,7 +50,7 @@ In the future I plan to add a 4-digit 7-segment LED display so that scores or ot
 ![](https://cloud.githubusercontent.com/assets/15948651/22408998/11801dba-e640-11e6-93ca-581098b19ba4.JPG)
 The only game that I have programmed for the Simplex8 is Pong. The Blue LEDs are the paddle for the Blue controller, the Green LEDs are the paddles for the green controller and the Red led is the ball. You can play it yourself on the Simulator!
 ##Simulator
-I wrote a simulator in JS using the Rat game engine. It is a work in progress because emulating the display has proven to be difficult (trying to display a display on a display is tricky).
+I wrote a simulator in JS using the Rat game engine (see http://wahoo.com/rat/). It is a work in progress because emulating the display has proven to be difficult (trying to display a display on a display is tricky).
 
 Hopefully it's working and you can see it here -> https://mckayransom.github.io/simplex8/WebSimulator/game/
 
