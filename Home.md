@@ -52,7 +52,7 @@ The only game that I have programmed for the Simplex8 is Pong. The Blue LEDs are
 ##Simulator
 I wrote a simulator in JS using the Rat game engine (see http://wahoo.com/rat/). It is a work in progress because emulating the display has proven to be difficult (trying to display a display on a display is tricky).
 
-Hopefully it's working and you can see it here -> https://mckayransom.github.io/simplex8/WebSimulator/game/
+Hopefully it's working and you can see it here -> https://mckayransom.github.io/simplex8/simulator/game/index.html
 
 (press 'k' to start and stop the clock, 't' to run just one clock cycle.)
 
