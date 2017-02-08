@@ -17,8 +17,8 @@ Registers have an 4-bit op code:
 	"SUB":   6,   #sub acc from $arg
 	(7 is not currently used)
 	"SHIFT":  8,  #right shift ACC by one
-	"AND":   9,   #logical AND operation, ACC with $arg
-	"OR":    10,  #logical OR operation, ACC with $arg
+	"AND":   9,   #logical AND, ACC with $arg, result in ACC
+	"OR":    10,  #logical OR, ACC with $arg, result in ACC
 	"JMP":   11,  #jump (branch) on condition (arg) 
 	"STORE":  12, #store $arg in memory
 	"LOAD":  13,  #load from memory and store in $arg
