@@ -94,8 +94,8 @@ Memory-mapped-IO
   
 Selected by setting register 1 to 128 (or higher)  
   
-0 - Select Dot matrix Columns (0000_0001 is column one 1000_0000 is column 8) (right to left)    
-1 - Select Dot matrix Rows (0000_0001 is row one 1000_0000 is row 8) (bottom to top)      
+0 - Select Dot matrix Columns (0000_0001 is leftmost column 1, 1000_0000 is rightmost column 8) (left to right)    
+1 - Select Dot matrix Rows (0000_0001 is bottom row one 1000_0000 is top row 8) (bottom to top)      
 2 - Select Dot matrix Color (ACTIVE LOW) (XXXX_X110 = red, XXXX_X101 = green, XXXX_X011 = blue)  
 3 - Unused Output (planned output to Timer/speaker)  
 4 - Input from buttons/controllers (0, 0, 0, 0, blue_down, blue_up, green_down, green_up)  
