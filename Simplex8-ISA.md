@@ -91,7 +91,7 @@ To recap, to set any register 'a' to 78 you would:
     SET 78
     MOV $a
   
-##M emory
+## Memory
 The Simplex8 has two memory chips.  
   
 ### Instruction Memory
