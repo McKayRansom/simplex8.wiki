@@ -1,5 +1,6 @@
 
-#About The Project
+# About The Project
+
 Simplex8 is a micro-controller that I designed and built using 14 breadboards and over 50 integrated circuit(IC) chips. This repository contains the Arduino program to load instructions onto the micro-controller, an assembler written in go to turn semi-readable instructions like "ADD 5" into machine code, and a simulator to test programs.
 
 The pong program is currently the most complete example of what the computer can do. (although it can do much more) You should be able to run it on the simulator [here](https://mckayransom.github.io/simplex8/simulator/game/index.html) or by opening the index.html in the WebSimulator -> game folder. (arrows and WASD) (press k to start it running)
