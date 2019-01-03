@@ -1,10 +1,10 @@
  
 This page is a guide to understanding and using the Simplex8 ISA. See "Programming" for the actual process and "Specifications" for an overview/reference.
 
-#ISA
+# ISA
 The Simplex8 uses an entirely unique Instruction Set Architecture (ISA) that I designed. This was done mostly in the interest of simplicity. Simple is in the name for a reason. From the beginning I was planing on building the Simplex8 on a breadboard so I tried to make everything as simple as possible. Strangely enough, this ended up making some things complicated.  
   
-##Addition
+## Addition
 The basics: Each instruction is 8-bits. The first 4-bits are the operand, or opcode. They dictate what the instruction does. The last 4-bits are the parameters. Almost always this is a register to operate on.  
   
     ADD $2
@@ -91,15 +91,15 @@ To recap, to set any register 'a' to 78 you would:
     SET 78
     MOV $a
   
-##Memory
+##M emory
 The Simplex8 has two memory chips.  
   
-###Instruction Memory
+### Instruction Memory
 First the ROM or Instruction memory. The ROM is actually an EEPROM (Erasable Electronically Programmable Read Only Memory) That is re-programmed by the arduino every time a new program is loading into the Simplex8. The instruction memory stores all of the instructions that are being executed. It has 32k bytes of memory. In other words it can store over 32,000 8-bit numbers which in this case are instructions. To address 32,000 memory locations requires 15-bits (2^15 = 32,768).  
   
 This presents quite a problem for an 8-bit computer. If I simply limited the computer to 8-bits of addressing programs have a maximum length of only 256 instructions. This is not enough and is quickly filled up by even relatively simple programs. My solution was to split the address in half. Whenever an address is needed, the lower 8-bits are taken from the accumulator and the upper 8-bits are taken from register 1. This means there are only really 14 general purpose registers (because 0 is the acc and 1 is often used for an address) but that is a small price to pay for 125 times more memory. The maximum number of instructions using 16-bits is 32,768.  
   
-###Program Memory
+### Program Memory
   
 Program memory is entirely separate from the instruction memory. This means that a program can not change it's code or generate another program. I did this because control circuitry is vastly simplified. If they were one chip a machine cycle would consist of reading an instruction, storing it in an instruction register, executing the instruction, and writing back any values to the memory. Instead with the memories separated the machine cycle is just execute instruction at this address, move on.  
   
@@ -118,7 +118,7 @@ See the technical specs wiki article for which addresses.
   
 This gives you the background knowledge for the big stuff...  
   
-##Branching
+## Branching
 As anyone who has ever programmed anything can tell you, a program that just runs straight through is mostly useless. Computers rely on loops in order to accomplish anything.  
   
 Take a basic while loop in C or C++  
@@ -183,7 +183,7 @@ Another thing, JMPIF is the same instruction as JMP. They are both OP-code 11. I
   
 So let's talk about some other ways to jump!  
   
-##Functions
+## Functions
 In writing code I started really wishing for an easier way to do something like this:  
   
     \\doing stuff....
@@ -226,7 +226,7 @@ It is important to note that the return address is put in registers 14 and 15. S
   
 You can call a function within a function by moving registers 14 and 15 somewhere else (I suggest into memory) and then putting it back when you have finished and are ready to return. I do this in the pong program.
     
-##other notes
+## other notes
 A few other things you should probably know when programming in the Simplex8 ISA:
  * NOP or instruction 0 just does nothing (NOP stands for no operation) (NOOP is the same thing)
  * Comparing is automatically done on any arithmetic instruction. So CMP (compare) and EQUAL (equals) are just aliases for AND. (to save instructions).
